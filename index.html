@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Université - Accueil</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(90deg, skyblue,white);
+        }
+
+        /* --- Navigation --- */
+        header {
+            background-image: url("Univers.jpg");
+            margin :4px;
+            border-radius :10px;
+            border-color: black;
+            padding: 20px;
+            color: Yellow;
+            text-align: center;
+            text- shadow : -1px -1px 0 black, -1px 1px 0 black, 1px -1px 0 black;
+        }
+        h1{text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            background: #0055aa;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #0077dd;
+        }
+
+        /* --- Section d'accueil --- */
+        .hero {
+            background: url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b") center/cover;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 3px black;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+        .hero {
+           margin : 4px;
+           padding : 4px;
+           border-radius:10px;
+        }
+
+        /* --- Contenu --- */
+        .content {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .content h2 {
+            color: #003366;
+        }
+  .animate-text {
+    animation: slide-in 5s ease forwards;
+  }
+
+  @keyframes slide-in {
+    0% {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+      
+   .animate-text {
+    animation: slide-in 5s ease forwards;
+  }
+
+  @keyframes slide-in {
+    0% {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }     
+    </style>
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <div class="hero-content">
+        <h1 class="animate-text" style="background:none; border-radius :3%">UNIVERSITÉ SAINT VINCENT DE PAUL AKAMASOA</h1>
+        </div>
+
+        <nav>
+            <a href="propos.html"><button>À propos</button></a>
+            <a href="contact.html"><button>Contact</button></a>
+        </nav>
+    </header>
+
+    <!-- Section visuelle -->
+    <div class="hero">
+        <h1 class="animate-text"style="color: lightgreen">Bienvenue à notre Université</h1>
+    </div>
+
+    <!-- Contenu -->
+    <div class="content">
+        <h2 style="font-weight :bold; font-family :times new roman">Action - Espoir - Solidarité</h2>
+        <p style="font-weight :bold">
+            Notre université offre des programmes modernes, des enseignants qualifiés et un environnement adapté
+            pour préparer les étudiants au monde professionnel.
+        </p>
+    </div>
+    <footer style="background :linear-gradient(90deg,#fff,lightgreen);font-weight:bold;padding:5%">
+        ©2025 USVPA_site by Rado.A
+    </footer>
+
+</body>
+</html>
